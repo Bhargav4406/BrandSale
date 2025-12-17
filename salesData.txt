@@ -1,0 +1,7 @@
+Levi's,Jeans,2,2400.0
+Zara,Shirt,1,1800.0
+Nike,T-Shirt,3,4500.0
+Puma,Track Pants,2,3000.0
+H&M,Top,1,1500.0
+Puma,Track Pants,1,1500.0
+puma,pants,1,3000.0
